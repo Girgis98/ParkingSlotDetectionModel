@@ -1,0 +1,10 @@
+wandb:
+  enabled: False
+  project: parking-detection
+  entity: null
+comet:
+  enabled: False
+  project_name: parking-detection
+clearml:
+  enabled: False
+  project_name: parking-detection
